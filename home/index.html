@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Tees Valley Dashboard — APS & IoD</title>
+
+  <link rel="stylesheet" href="dashboard.css" />
+  <script src="https://cdn.plot.ly/plotly-2.32.0.min.js"></script>
+</head>
+
+<body>
+  <div class="layout">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+      <div class="sidebar-header">
+        <h1>Tees Valley Dashboard</h1>
+        <p>APS 2022 Tables 1–9 & IoD 2025 Table 10</p>
+      </div>
+
+      <div class="story-box">
+        <h2>Story focus</h2>
+        <p>
+          Use this dashboard to explore economic inactivity (APS 2022)
+          and deprivation (IoD 2025 IMD deciles) across Tees Valley.
+        </p>
+      </div>
+
+      <div class="control-group">
+        <label>Dataset / Table</label>
+        <select id="datasetSelect"></select>
+      </div>
+
+      <div class="control-group">
+        <label>Metric</label>
+        <select id="metricSelect"></select>
+      </div>
+
+      <div class="control-group">
+        <label id="splitLabel">Filter (age / sex / group)</label>
+        <select id="splitSelect">
+          <option value="__all__">All</option>
+        </select>
+      </div>
+
+      <div class="control-group">
+        <label>Bar layout</label>
+        <select id="barModeSelect">
+          <option value="stack">Stacked</option>
+          <option value="group">Grouped</option>
+        </select>
+      </div>
+
+      <div class="control-group">
+        <label>Compare LAs</label>
+        <select id="compareSelect" multiple size="6"></select>
+        <small class="note-small">Hold Ctrl (Cmd) to select more than one.</small>
+      </div>
+
+      <!-- FIXED NOTE PANEL (correct id + internal content wrapper) -->
+      <div id="notesPanel" class="notes-box">
+        <strong>NOTES</strong>
+        <div id="notesContent" class="notes-content">
+          Select a table to see a description.
+        </div>
+      </div>
+    </aside>
+
+    <!-- MAIN AREA -->
+    <main class="main">
+      <div id="chartTitle" class="chart-title"></div>
+      <div id="chartSubTitle" class="chart-subtitle"></div>
+
+      <!-- Chart area -->
+      <div id="chart" class="chart"></div>
+
+      <div class="footer-note">
+        Source: Annual Population Survey (APS) 2022
+        & Indices of Deprivation (IoD) 2025.
+      </div>
+    </main>
+
+  </div>
+
+  <script src="dashboard.js"></script>
+</body>
+</html>

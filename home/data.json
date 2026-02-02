@@ -1,0 +1,2144 @@
+{
+  "tables": {
+    "Table 1": {
+      "title": "Table 1",
+      "areaColumn": "Combined Authority or Local Authority",
+      "splitColumn": null,
+      "categories": [
+        "Inactive - Long term sick",
+        "Inactive - Looking after family / home",
+        "Inactive - Other",
+        "Inactive - Retired",
+        "Inactive - Student",
+        "Inactive - Temporary Sick"
+      ],
+      "rows": [
+        {
+          "area": "Darlington",
+          "split": null,
+          "total_inactivity": 13300.0,
+          "categories": {
+            "Inactive - Long term sick": 4000.0,
+            "Inactive - Looking after family / home": 3400.0,
+            "Inactive - Other": 1900.0,
+            "Inactive - Retired": 2000.0,
+            "Inactive - Student": 2000.0
+          }
+        },
+        {
+          "area": "Hartlepool",
+          "split": null,
+          "total_inactivity": 15700.0,
+          "categories": {
+            "Inactive - Long term sick": 6000.0,
+            "Inactive - Looking after family / home": 2300.0,
+            "Inactive - Other": 1900.0,
+            "Inactive - Retired": 2100.0,
+            "Inactive - Student": 2800.0,
+            "Inactive - Temporary Sick": 600.0
+          }
+        },
+        {
+          "area": "Middlesbrough",
+          "split": null,
+          "total_inactivity": 25600.0,
+          "categories": {
+            "Inactive - Long term sick": 8200.0,
+            "Inactive - Looking after family / home": 7500.0,
+            "Inactive - Other": 2700.0,
+            "Inactive - Retired": 2200.0,
+            "Inactive - Student": 4100.0,
+            "Inactive - Temporary Sick": 900.0
+          }
+        },
+        {
+          "area": "Redcar & Cleveland",
+          "split": null,
+          "total_inactivity": 22900.0,
+          "categories": {
+            "Inactive - Long term sick": 9300.0,
+            "Inactive - Looking after family / home": 3800.0,
+            "Inactive - Other": 1900.0,
+            "Inactive - Retired": 3200.0,
+            "Inactive - Student": 3900.0
+          }
+        },
+        {
+          "area": "Stockton-on-Tees",
+          "split": null,
+          "total_inactivity": 27900.0,
+          "categories": {
+            "Inactive - Long term sick": 9800.0,
+            "Inactive - Looking after family / home": 2900.0,
+            "Inactive - Other": 4100.0,
+            "Inactive - Retired": 3700.0,
+            "Inactive - Student": 6200.0,
+            "Inactive - Temporary Sick": 1200.0
+          }
+        }
+      ]
+    },
+    "Table 2": {
+      "title": "Table 2",
+      "areaColumn": "Combined Authority or Local Authority",
+      "splitColumn": "Sex",
+      "categories": [
+        "Inactive - Long term sick",
+        "Inactive - Looking after family / home",
+        "Inactive - Other",
+        "Inactive - Retired",
+        "Inactive - Student",
+        "Inactive - Temporary Sick"
+      ],
+      "rows": [
+        {
+          "area": "Darlington",
+          "split": "Male",
+          "total_inactivity": 5700.0,
+          "categories": {
+            "Inactive - Long term sick": 1700.0,
+            "Inactive - Looking after family / home": 400.0,
+            "Inactive - Other": 900.0,
+            "Inactive - Retired": 1200.0,
+            "Inactive - Student": 1500.0
+          }
+        },
+        {
+          "area": "Darlington",
+          "split": "Female",
+          "total_inactivity": 7600.0,
+          "categories": {
+            "Inactive - Long term sick": 2300.0,
+            "Inactive - Looking after family / home": 2900.0,
+            "Inactive - Other": 1000.0,
+            "Inactive - Retired": 900.0,
+            "Inactive - Student": 400.0
+          }
+        },
+        {
+          "area": "Hartlepool",
+          "split": "Male",
+          "total_inactivity": 6400.0,
+          "categories": {
+            "Inactive - Long term sick": 2500.0,
+            "Inactive - Other": 1300.0,
+            "Inactive - Retired": 1100.0,
+            "Inactive - Student": 1000.0,
+            "Inactive - Temporary Sick": 400.0
+          }
+        },
+        {
+          "area": "Hartlepool",
+          "split": "Female",
+          "total_inactivity": 9400.0,
+          "categories": {
+            "Inactive - Long term sick": 3500.0,
+            "Inactive - Looking after family / home": 2300.0,
+            "Inactive - Other": 700.0,
+            "Inactive - Retired": 1000.0,
+            "Inactive - Student": 1800.0
+          }
+        },
+        {
+          "area": "Middlesbrough",
+          "split": "Male",
+          "total_inactivity": 9600.0,
+          "categories": {
+            "Inactive - Long term sick": 4400.0,
+            "Inactive - Other": 1200.0,
+            "Inactive - Retired": 800.0,
+            "Inactive - Student": 2000.0,
+            "Inactive - Temporary Sick": 700.0
+          }
+        },
+        {
+          "area": "Middlesbrough",
+          "split": "Female",
+          "total_inactivity": 16000.0,
+          "categories": {
+            "Inactive - Long term sick": 3800.0,
+            "Inactive - Looking after family / home": 7000.0,
+            "Inactive - Other": 1400.0,
+            "Inactive - Retired": 1500.0,
+            "Inactive - Student": 2100.0
+          }
+        },
+        {
+          "area": "Redcar & Cleveland",
+          "split": "Male",
+          "total_inactivity": 10000.0,
+          "categories": {
+            "Inactive - Long term sick": 5600.0,
+            "Inactive - Looking after family / home": 500.0,
+            "Inactive - Other": 1300.0,
+            "Inactive - Retired": 1500.0,
+            "Inactive - Student": 1300.0
+          }
+        },
+        {
+          "area": "Redcar & Cleveland",
+          "split": "Female",
+          "total_inactivity": 12800.0,
+          "categories": {
+            "Inactive - Long term sick": 3700.0,
+            "Inactive - Looking after family / home": 3300.0,
+            "Inactive - Other": 600.0,
+            "Inactive - Retired": 1800.0,
+            "Inactive - Student": 2700.0
+          }
+        },
+        {
+          "area": "Stockton-on-Tees",
+          "split": "Male",
+          "total_inactivity": 13100.0,
+          "categories": {
+            "Inactive - Long term sick": 4100.0,
+            "Inactive - Looking after family / home": 1000.0,
+            "Inactive - Other": 2300.0,
+            "Inactive - Retired": 2000.0,
+            "Inactive - Student": 3000.0,
+            "Inactive - Temporary Sick": 700.0
+          }
+        },
+        {
+          "area": "Stockton-on-Tees",
+          "split": "Female",
+          "total_inactivity": 14900.0,
+          "categories": {
+            "Inactive - Long term sick": 5800.0,
+            "Inactive - Looking after family / home": 2000.0,
+            "Inactive - Other": 1800.0,
+            "Inactive - Retired": 1600.0,
+            "Inactive - Student": 3200.0
+          }
+        }
+      ]
+    },
+    "Table 3": {
+      "title": "Table 3",
+      "areaColumn": "Combined Authority or Local Authority",
+      "splitColumn": "Age group",
+      "categories": [
+        "Inactive - Long term sick",
+        "Inactive - Looking after family / home",
+        "Inactive - Other",
+        "Inactive - Retired",
+        "Inactive - Student",
+        "Inactive - Temporary Sick"
+      ],
+      "rows": [
+        {
+          "area": "Darlington",
+          "split": "16 to 20",
+          "total_inactivity": 1600.0,
+          "categories": {
+            "Inactive - Student": 1400.0
+          }
+        },
+        {
+          "area": "Darlington",
+          "split": "21 to 24",
+          "total_inactivity": 1600.0,
+          "categories": {
+            "Inactive - Looking after family / home": 700.0
+          }
+        },
+        {
+          "area": "Darlington",
+          "split": "25 to 29",
+          "total_inactivity": 400.0,
+          "categories": {
+            "Inactive - Looking after family / home": 400.0
+          }
+        },
+        {
+          "area": "Darlington",
+          "split": "30 to 34",
+          "total_inactivity": 1500.0,
+          "categories": {
+            "Inactive - Long term sick": 500.0,
+            "Inactive - Looking after family / home": 900.0
+          }
+        },
+        {
+          "area": "Darlington",
+          "split": "35 to 39",
+          "total_inactivity": 700.0,
+          "categories": {
+            "Inactive - Other": 600.0
+          }
+        },
+        {
+          "area": "Darlington",
+          "split": "40 to 44",
+          "total_inactivity": 500.0,
+          "categories": {
+            "Inactive - Long term sick": 300.0
+          }
+        },
+        {
+          "area": "Darlington",
+          "split": "45 to 49",
+          "total_inactivity": 1100.0,
+          "categories": {
+            "Inactive - Long term sick": 700.0
+          }
+        },
+        {
+          "area": "Darlington",
+          "split": "50 to 54",
+          "total_inactivity": 1900.0,
+          "categories": {
+            "Inactive - Long term sick": 1000.0,
+            "Inactive - Looking after family / home": 400.0
+          }
+        },
+        {
+          "area": "Darlington",
+          "split": "55 to 59",
+          "total_inactivity": 1600.0,
+          "categories": {
+            "Inactive - Long term sick": 300.0,
+            "Inactive - Looking after family / home": 500.0,
+            "Inactive - Other": 300.0,
+            "Inactive - Retired": 500.0
+          }
+        },
+        {
+          "area": "Darlington",
+          "split": "60 to 64",
+          "total_inactivity": 2400.0,
+          "categories": {
+            "Inactive - Long term sick": 700.0,
+            "Inactive - Looking after family / home": 100.0,
+            "Inactive - Other": 300.0,
+            "Inactive - Retired": 1300.0
+          }
+        },
+        {
+          "area": "Hartlepool",
+          "split": "16 to 20",
+          "total_inactivity": 3200.0,
+          "categories": {
+            "Inactive - Other": 300.0,
+            "Inactive - Student": 2200.0
+          }
+        },
+        {
+          "area": "Hartlepool",
+          "split": "21 to 24",
+          "total_inactivity": 2000.0,
+          "categories": {
+            "Inactive - Long term sick": 800.0,
+            "Inactive - Looking after family / home": 600.0
+          }
+        },
+        {
+          "area": "Hartlepool",
+          "split": "25 to 29",
+          "total_inactivity": 1000.0,
+          "categories": {
+            "Inactive - Long term sick": 500.0
+          }
+        },
+        {
+          "area": "Hartlepool",
+          "split": "35 to 39",
+          "total_inactivity": 1200.0,
+          "categories": {
+            "Inactive - Other": 500.0
+          }
+        },
+        {
+          "area": "Hartlepool",
+          "split": "45 to 49",
+          "total_inactivity": 600.0,
+          "categories": {
+            "Inactive - Long term sick": 500.0
+          }
+        },
+        {
+          "area": "Hartlepool",
+          "split": "50 to 54",
+          "total_inactivity": 600.0,
+          "categories": {
+            "Inactive - Long term sick": 300.0
+          }
+        },
+        {
+          "area": "Hartlepool",
+          "split": "55 to 59",
+          "total_inactivity": 2600.0,
+          "categories": {
+            "Inactive - Long term sick": 1600.0,
+            "Inactive - Other": 300.0
+          }
+        },
+        {
+          "area": "Hartlepool",
+          "split": "60 to 64",
+          "total_inactivity": 3900.0,
+          "categories": {
+            "Inactive - Long term sick": 1500.0,
+            "Inactive - Looking after family / home": 400.0,
+            "Inactive - Other": 200.0,
+            "Inactive - Retired": 1600.0
+          }
+        },
+        {
+          "area": "Middlesbrough",
+          "split": "16 to 20",
+          "total_inactivity": 3300.0,
+          "categories": {
+            "Inactive - Student": 2900.0
+          }
+        },
+        {
+          "area": "Middlesbrough",
+          "split": "21 to 24",
+          "total_inactivity": 3200.0,
+          "categories": {
+            "Inactive - Looking after family / home": 1600.0,
+            "Inactive - Student": 800.0
+          }
+        },
+        {
+          "area": "Middlesbrough",
+          "split": "30 to 34",
+          "total_inactivity": 2200.0,
+          "categories": {
+            "Inactive - Long term sick": 1000.0,
+            "Inactive - Looking after family / home": 900.0
+          }
+        },
+        {
+          "area": "Middlesbrough",
+          "split": "35 to 39",
+          "total_inactivity": 2200.0,
+          "categories": {
+            "Inactive - Looking after family / home": 1300.0
+          }
+        },
+        {
+          "area": "Middlesbrough",
+          "split": "40 to 44",
+          "total_inactivity": 1900.0,
+          "categories": {
+            "Inactive - Long term sick": 1300.0
+          }
+        },
+        {
+          "area": "Middlesbrough",
+          "split": "45 to 49",
+          "total_inactivity": 2700.0,
+          "categories": {
+            "Inactive - Long term sick": 1000.0,
+            "Inactive - Looking after family / home": 1100.0,
+            "Inactive - Other": 500.0
+          }
+        },
+        {
+          "area": "Middlesbrough",
+          "split": "50 to 54",
+          "total_inactivity": 1900.0,
+          "categories": {
+            "Inactive - Long term sick": 800.0,
+            "Inactive - Looking after family / home": 1000.0
+          }
+        },
+        {
+          "area": "Middlesbrough",
+          "split": "55 to 59",
+          "total_inactivity": 2300.0,
+          "categories": {
+            "Inactive - Long term sick": 1200.0,
+            "Inactive - Looking after family / home": 400.0,
+            "Inactive - Retired": 700.0
+          }
+        },
+        {
+          "area": "Middlesbrough",
+          "split": "60 to 64",
+          "total_inactivity": 4000.0,
+          "categories": {
+            "Inactive - Long term sick": 1400.0,
+            "Inactive - Looking after family / home": 400.0,
+            "Inactive - Other": 300.0,
+            "Inactive - Retired": 1600.0
+          }
+        },
+        {
+          "area": "Redcar & Cleaveland",
+          "split": "16 to 20",
+          "total_inactivity": 2700.0,
+          "categories": {
+            "Inactive - Student": 2200.0
+          }
+        },
+        {
+          "area": "Redcar & Cleaveland",
+          "split": "21 to 24",
+          "total_inactivity": 2100.0,
+          "categories": {
+            "Inactive - Long term sick": 900.0
+          }
+        },
+        {
+          "area": "Redcar & Cleaveland",
+          "split": "25 to 29",
+          "total_inactivity": 2300.0,
+          "categories": {
+            "Inactive - Long term sick": 1000.0
+          }
+        },
+        {
+          "area": "Redcar & Cleaveland",
+          "split": "30 to 34",
+          "total_inactivity": 2000.0,
+          "categories": {
+            "Inactive - Long term sick": 1200.0
+          }
+        },
+        {
+          "area": "Redcar & Cleaveland",
+          "split": "35 to 39",
+          "total_inactivity": 1200.0,
+          "categories": {
+            "Inactive - Long term sick": 600.0,
+            "Inactive - Looking after family / home": 600.0
+          }
+        },
+        {
+          "area": "Redcar & Cleaveland",
+          "split": "40 to 44",
+          "total_inactivity": 1200.0,
+          "categories": {
+            "Inactive - Looking after family / home": 800.0
+          }
+        },
+        {
+          "area": "Redcar & Cleaveland",
+          "split": "45 to 49",
+          "total_inactivity": 1100.0,
+          "categories": {
+            "Inactive - Long term sick": 500.0,
+            "Inactive - Looking after family / home": 600.0
+          }
+        },
+        {
+          "area": "Redcar & Cleaveland",
+          "split": "50 to 54",
+          "total_inactivity": 1200.0,
+          "categories": {
+            "Inactive - Long term sick": 1200.0
+          }
+        },
+        {
+          "area": "Redcar & Cleaveland",
+          "split": "55 to 59",
+          "total_inactivity": 3200.0,
+          "categories": {
+            "Inactive - Long term sick": 1600.0,
+            "Inactive - Looking after family / home": 400.0,
+            "Inactive - Other": 400.0,
+            "Inactive - Retired": 700.0
+          }
+        },
+        {
+          "area": "Redcar & Cleaveland",
+          "split": "60 to 64",
+          "total_inactivity": 5900.0,
+          "categories": {
+            "Inactive - Long term sick": 2300.0,
+            "Inactive - Looking after family / home": 600.0,
+            "Inactive - Other": 600.0,
+            "Inactive - Retired": 2500.0
+          }
+        },
+        {
+          "area": "Stockton-on-Tees",
+          "split": "16 to 20",
+          "total_inactivity": 7000.0,
+          "categories": {
+            "Inactive - Other": 1900.0,
+            "Inactive - Student": 5100.0
+          }
+        },
+        {
+          "area": "Stockton-on-Tees",
+          "split": "40 to 44",
+          "total_inactivity": 1100.0,
+          "categories": {
+            "Inactive - Temporary Sick": 900.0
+          }
+        },
+        {
+          "area": "Stockton-on-Tees",
+          "split": "45 to 49",
+          "total_inactivity": 2000.0,
+          "categories": {
+            "Inactive - Long term sick": 1100.0,
+            "Inactive - Looking after family / home": 700.0
+          }
+        },
+        {
+          "area": "Stockton-on-Tees",
+          "split": "50 to 54",
+          "total_inactivity": 3800.0,
+          "categories": {
+            "Inactive - Long term sick": 2400.0,
+            "Inactive - Looking after family / home": 800.0
+          }
+        },
+        {
+          "area": "Stockton-on-Tees",
+          "split": "55 to 59",
+          "total_inactivity": 5000.0,
+          "categories": {
+            "Inactive - Long term sick": 2500.0,
+            "Inactive - Looking after family / home": 600.0,
+            "Inactive - Other": 900.0,
+            "Inactive - Retired": 900.0
+          }
+        },
+        {
+          "area": "Stockton-on-Tees",
+          "split": "60 to 64",
+          "total_inactivity": 5100.0,
+          "categories": {
+            "Inactive - Long term sick": 1900.0,
+            "Inactive - Retired": 2800.0
+          }
+        }
+      ]
+    },
+    "Table 4": {
+      "title": "Table 4",
+      "areaColumn": "Combined Authority or Local Authority",
+      "splitColumn": "Ethnicity",
+      "categories": [
+        "Inactive - Long term sick",
+        "Inactive - Looking after family / home",
+        "Inactive - Other",
+        "Inactive - Retired",
+        "Inactive - Student",
+        "Inactive - Temporary Sick"
+      ],
+      "rows": [
+        {
+          "area": "Darlington",
+          "split": "White",
+          "total_inactivity": 12300.0,
+          "categories": {
+            "Inactive - Long term sick": 3900.0,
+            "Inactive - Looking after family / home": 3100.0,
+            "Inactive - Other": 1700.0,
+            "Inactive - Retired": 2000.0,
+            "Inactive - Student": 1600.0
+          }
+        },
+        {
+          "area": "Hartlepool",
+          "split": "White",
+          "total_inactivity": 14700.0,
+          "categories": {
+            "Inactive - Long term sick": 5700.0,
+            "Inactive - Looking after family / home": 2300.0,
+            "Inactive - Other": 1500.0,
+            "Inactive - Retired": 2100.0,
+            "Inactive - Student": 2400.0,
+            "Inactive - Temporary Sick": 600.0
+          }
+        },
+        {
+          "area": "Middlesbrough",
+          "split": "White",
+          "total_inactivity": 20800.0,
+          "categories": {
+            "Inactive - Long term sick": 7300.0,
+            "Inactive - Looking after family / home": 6300.0,
+            "Inactive - Other": 1900.0,
+            "Inactive - Retired": 2100.0,
+            "Inactive - Student": 2600.0,
+            "Inactive - Temporary Sick": 700.0
+          }
+        },
+        {
+          "area": "Middlesbrough",
+          "split": "Asian / Asian British",
+          "total_inactivity": 3400.0,
+          "categories": {
+            "Inactive - Long term sick": 600.0,
+            "Inactive - Looking after family / home": 900.0,
+            "Inactive - Student": 1200.0
+          }
+        },
+        {
+          "area": "Redcar & Cleaveland",
+          "split": "White",
+          "total_inactivity": 22000.0,
+          "categories": {
+            "Inactive - Long term sick": 8800.0,
+            "Inactive - Looking after family / home": 3400.0,
+            "Inactive - Other": 1900.0,
+            "Inactive - Retired": 3200.0,
+            "Inactive - Student": 3900.0
+          }
+        },
+        {
+          "area": "Stockton-on-Tees",
+          "split": "White",
+          "total_inactivity": 25100.0,
+          "categories": {
+            "Inactive - Long term sick": 9300.0,
+            "Inactive - Looking after family / home": 2600.0,
+            "Inactive - Other": 3900.0,
+            "Inactive - Retired": 3700.0,
+            "Inactive - Student": 4500.0,
+            "Inactive - Temporary Sick": 1200.0
+          }
+        }
+      ]
+    },
+    "Table 5": {
+      "title": "Table 5",
+      "areaColumn": "Combined Authority or Local Authority",
+      "splitColumn": "Highest Qualification",
+      "categories": [
+        "Inactive - Long term sick",
+        "Inactive - Looking after family / home",
+        "Inactive - Other",
+        "Inactive - Retired",
+        "Inactive - Student",
+        "Inactive - Temporary Sick"
+      ],
+      "rows": [
+        {
+          "area": "Darlington",
+          "split": "Degree or equivalent",
+          "total_inactivity": 2800.0,
+          "categories": {
+            "Inactive - Long term sick": 400.0,
+            "Inactive - Looking after family / home": 700.0,
+            "Inactive - Other": 300.0,
+            "Inactive - Retired": 900.0,
+            "Inactive - Student": 500.0
+          }
+        },
+        {
+          "area": "Darlington",
+          "split": "Higher education",
+          "total_inactivity": 1000.0,
+          "categories": {
+            "Inactive - Long term sick": 300.0,
+            "Inactive - Retired": 300.0
+          }
+        },
+        {
+          "area": "Darlington",
+          "split": "GCE A level or equivalent",
+          "total_inactivity": 2500.0,
+          "categories": {
+            "Inactive - Long term sick": 800.0,
+            "Inactive - Looking after family / home": 700.0,
+            "Inactive - Retired": 300.0,
+            "Inactive - Student": 400.0
+          }
+        },
+        {
+          "area": "Darlington",
+          "split": "GCSE grades C and higher or equivalent",
+          "total_inactivity": 3400.0,
+          "categories": {
+            "Inactive - Long term sick": 900.0,
+            "Inactive - Looking after family / home": 1100.0,
+            "Inactive - Other": 600.0,
+            "Inactive - Retired": 300.0,
+            "Inactive - Student": 500.0
+          }
+        },
+        {
+          "area": "Darlington",
+          "split": "Other qualification",
+          "total_inactivity": 2200.0,
+          "categories": {
+            "Inactive - Long term sick": 900.0,
+            "Inactive - Other": 600.0,
+            "Inactive - Retired": 200.0,
+            "Inactive - Student": 400.0
+          }
+        },
+        {
+          "area": "Darlington",
+          "split": "No qualification",
+          "total_inactivity": 1000.0,
+          "categories": {
+            "Inactive - Long term sick": 500.0,
+            "Inactive - Looking after family / home": 300.0
+          }
+        },
+        {
+          "area": "Hartlepool",
+          "split": "Degree or equivalent",
+          "total_inactivity": 1200.0,
+          "categories": {
+            "Inactive - Long term sick": 400.0,
+            "Inactive - Retired": 500.0
+          }
+        },
+        {
+          "area": "Hartlepool",
+          "split": "Higher education",
+          "total_inactivity": 700.0,
+          "categories": {
+            "Inactive - Retired": 400.0
+          }
+        },
+        {
+          "area": "Hartlepool",
+          "split": "GCE A level or equivalent",
+          "total_inactivity": 5100.0,
+          "categories": {
+            "Inactive - Long term sick": 1000.0,
+            "Inactive - Looking after family / home": 800.0,
+            "Inactive - Other": 500.0,
+            "Inactive - Retired": 600.0,
+            "Inactive - Student": 1900.0
+          }
+        },
+        {
+          "area": "Hartlepool",
+          "split": "GCSE grades C and higher or equivalent",
+          "total_inactivity": 3700.0,
+          "categories": {
+            "Inactive - Long term sick": 1900.0,
+            "Inactive - Looking after family / home": 500.0,
+            "Inactive - Other": 500.0,
+            "Inactive - Retired": 200.0,
+            "Inactive - Student": 400.0
+          }
+        },
+        {
+          "area": "Hartlepool",
+          "split": "Other qualification",
+          "total_inactivity": 2100.0,
+          "categories": {
+            "Inactive - Long term sick": 700.0,
+            "Inactive - Looking after family / home": 500.0,
+            "Inactive - Other": 500.0
+          }
+        },
+        {
+          "area": "Hartlepool",
+          "split": "No qualification",
+          "total_inactivity": 2100.0,
+          "categories": {
+            "Inactive - Long term sick": 1500.0
+          }
+        },
+        {
+          "area": "Middlesbrough",
+          "split": "Degree or equivalent",
+          "total_inactivity": 3100.0,
+          "categories": {
+            "Inactive - Looking after family / home": 1000.0,
+            "Inactive - Retired": 1100.0
+          }
+        },
+        {
+          "area": "Middlesbrough",
+          "split": "Higher education",
+          "total_inactivity": 600.0,
+          "categories": {
+            "Inactive - Retired": 200.0
+          }
+        },
+        {
+          "area": "Middlesbrough",
+          "split": "GCE A level or equivalent",
+          "total_inactivity": 5200.0,
+          "categories": {
+            "Inactive - Long term sick": 1300.0,
+            "Inactive - Looking after family / home": 1300.0,
+            "Inactive - Other": 1000.0,
+            "Inactive - Retired": 400.0,
+            "Inactive - Student": 1100.0
+          }
+        },
+        {
+          "area": "Middlesbrough",
+          "split": "GCSE grades C and higher or equivalent",
+          "total_inactivity": 6900.0,
+          "categories": {
+            "Inactive - Long term sick": 2500.0,
+            "Inactive - Looking after family / home": 2500.0,
+            "Inactive - Student": 900.0,
+            "Inactive - Temporary Sick": 900.0
+          }
+        },
+        {
+          "area": "Middlesbrough",
+          "split": "Other qualification",
+          "total_inactivity": 3500.0,
+          "categories": {
+            "Inactive - Long term sick": 1200.0,
+            "Inactive - Looking after family / home": 1100.0,
+            "Inactive - Other": 1000.0
+          }
+        },
+        {
+          "area": "Middlesbrough",
+          "split": "No qualification",
+          "total_inactivity": 5300.0,
+          "categories": {
+            "Inactive - Long term sick": 2900.0,
+            "Inactive - Looking after family / home": 1100.0,
+            "Inactive - Student": 1200.0
+          }
+        },
+        {
+          "area": "Redcar & Cleaveland",
+          "split": "Degree or equivalent",
+          "total_inactivity": 1700.0,
+          "categories": {
+            "Inactive - Looking after family / home": 600.0,
+            "Inactive - Retired": 500.0
+          }
+        },
+        {
+          "area": "Redcar & Cleaveland",
+          "split": "Higher education",
+          "total_inactivity": 900.0,
+          "categories": {
+            "Inactive - Retired": 300.0
+          }
+        },
+        {
+          "area": "Redcar & Cleaveland",
+          "split": "GCE A level or equivalent",
+          "total_inactivity": 5200.0,
+          "categories": {
+            "Inactive - Long term sick": 1500.0,
+            "Inactive - Looking after family / home": 1000.0,
+            "Inactive - Retired": 600.0,
+            "Inactive - Student": 1900.0
+          }
+        },
+        {
+          "area": "Redcar & Cleaveland",
+          "split": "GCSE grades C and higher or equivalent",
+          "total_inactivity": 6500.0,
+          "categories": {
+            "Inactive - Long term sick": 2800.0,
+            "Inactive - Looking after family / home": 800.0,
+            "Inactive - Other": 900.0,
+            "Inactive - Retired": 1100.0,
+            "Inactive - Student": 600.0
+          }
+        },
+        {
+          "area": "Redcar & Cleaveland",
+          "split": "Other qualification",
+          "total_inactivity": 1200.0,
+          "categories": {
+            "Inactive - Long term sick": 600.0
+          }
+        },
+        {
+          "area": "Redcar & Cleaveland",
+          "split": "No qualification",
+          "total_inactivity": 5500.0,
+          "categories": {
+            "Inactive - Long term sick": 3300.0,
+            "Inactive - Looking after family / home": 500.0,
+            "Inactive - Retired": 400.0,
+            "Inactive - Student": 900.0
+          }
+        },
+        {
+          "area": "Stockton-on-Tees",
+          "split": "Degree or equivalent",
+          "total_inactivity": 2100.0,
+          "categories": {
+            "Inactive - Long term sick": 1100.0,
+            "Inactive - Retired": 700.0
+          }
+        },
+        {
+          "area": "Stockton-on-Tees",
+          "split": "Higher education",
+          "total_inactivity": 600.0,
+          "categories": {
+            "Inactive - Retired": 300.0
+          }
+        },
+        {
+          "area": "Stockton-on-Tees",
+          "split": "GCE A level or equivalent",
+          "total_inactivity": 7200.0,
+          "categories": {
+            "Inactive - Long term sick": 2200.0,
+            "Inactive - Looking after family / home": 700.0,
+            "Inactive - Other": 1200.0,
+            "Inactive - Retired": 1400.0,
+            "Inactive - Student": 1500.0
+          }
+        },
+        {
+          "area": "Stockton-on-Tees",
+          "split": "GCSE grades C and higher or equivalent",
+          "total_inactivity": 8600.0,
+          "categories": {
+            "Inactive - Long term sick": 2900.0,
+            "Inactive - Looking after family / home": 1200.0,
+            "Inactive - Other": 1100.0,
+            "Inactive - Retired": 600.0,
+            "Inactive - Student": 2400.0
+          }
+        },
+        {
+          "area": "Stockton-on-Tees",
+          "split": "Other qualification",
+          "total_inactivity": 3100.0,
+          "categories": {
+            "Inactive - Long term sick": 1300.0,
+            "Inactive - Retired": 500.0
+          }
+        },
+        {
+          "area": "Stockton-on-Tees",
+          "split": "No qualification",
+          "total_inactivity": 3500.0,
+          "categories": {
+            "Inactive - Long term sick": 1000.0,
+            "Inactive - Student": 1100.0
+          }
+        }
+      ]
+    },
+    "Table 6 ": {
+      "title": "Table 6 ",
+      "areaColumn": "Combined Authority or Local Authority",
+      "splitColumn": "Main Health Condition",
+      "categories": [
+        "Inactive - Long term sick",
+        "Inactive - Looking after family / home",
+        "Inactive - Other",
+        "Inactive - Retired",
+        "Inactive - Student",
+        "Inactive - Temporary Sick"
+      ],
+      "rows": [
+        {
+          "area": "Darlington",
+          "split": "No long-lasting health condition or not disclosed",
+          "total_inactivity": 4700.0,
+          "categories": {
+            "Inactive - Long term sick": 300.0,
+            "Inactive - Looking after family / home": 1600.0,
+            "Inactive - Other": 600.0,
+            "Inactive - Retired": 900.0,
+            "Inactive - Student": 1400.0
+          }
+        },
+        {
+          "area": "Darlington",
+          "split": "Problems or disabilities connected with legs and feet",
+          "total_inactivity": 1000.0,
+          "categories": {
+            "Inactive - Long term sick": 400.0
+          }
+        },
+        {
+          "area": "Darlington",
+          "split": "Problems or disabilities connected with back and neck",
+          "total_inactivity": 700.0,
+          "categories": {
+            "Inactive - Retired": 400.0
+          }
+        },
+        {
+          "area": "Darlington",
+          "split": "Heart, blood pressure or blood circulation problems",
+          "total_inactivity": 700.0,
+          "categories": {
+            "Inactive - Retired": 300.0
+          }
+        },
+        {
+          "area": "Darlington",
+          "split": "Depression, bad nerves or anxiety",
+          "total_inactivity": 1000.0,
+          "categories": {
+            "Inactive - Long term sick": 500.0
+          }
+        },
+        {
+          "area": "Darlington",
+          "split": "Severe or specific learning difficulties",
+          "total_inactivity": 500.0,
+          "categories": {
+            "Inactive - Long term sick": 400.0
+          }
+        },
+        {
+          "area": "Darlington",
+          "split": "Mental illness or other nervous disorders",
+          "total_inactivity": 700.0,
+          "categories": {
+            "Inactive - Long term sick": 500.0
+          }
+        },
+        {
+          "area": "Darlington",
+          "split": "Progressive illness n.e.c.",
+          "total_inactivity": 400.0,
+          "categories": {
+            "Inactive - Long term sick": 400.0
+          }
+        },
+        {
+          "area": "Darlington",
+          "split": "Other problems or disabilities",
+          "total_inactivity": 1000.0,
+          "categories": {
+            "Inactive - Long term sick": 400.0,
+            "Inactive - Looking after family / home": 400.0
+          }
+        },
+        {
+          "area": "Hartlepool",
+          "split": "No long-lasting health condition or not disclosed",
+          "total_inactivity": 5500.0,
+          "categories": {
+            "Inactive - Long term sick": 300.0,
+            "Inactive - Looking after family / home": 1000.0,
+            "Inactive - Other": 900.0,
+            "Inactive - Retired": 800.0,
+            "Inactive - Student": 2400.0
+          }
+        },
+        {
+          "area": "Hartlepool",
+          "split": "Problems or disabilities connected with arms or hands",
+          "total_inactivity": 400.0,
+          "categories": {
+            "Inactive - Long term sick": 300.0
+          }
+        },
+        {
+          "area": "Hartlepool",
+          "split": "Problems or disabilities connected with legs and feet",
+          "total_inactivity": 1200.0,
+          "categories": {
+            "Inactive - Long term sick": 700.0,
+            "Inactive - Other": 200.0
+          }
+        },
+        {
+          "area": "Hartlepool",
+          "split": "Problems or disabilities connected with back and neck",
+          "total_inactivity": 1000.0,
+          "categories": {
+            "Inactive - Long term sick": 700.0
+          }
+        },
+        {
+          "area": "Hartlepool",
+          "split": "Chest or breathing problems, asthma, bronchitis",
+          "total_inactivity": 1200.0,
+          "categories": {
+            "Inactive - Long term sick": 900.0,
+            "Inactive - Retired": 200.0
+          }
+        },
+        {
+          "area": "Hartlepool",
+          "split": "Heart, blood pressure or blood circulation problems",
+          "total_inactivity": 1000.0,
+          "categories": {
+            "Inactive - Retired": 600.0
+          }
+        },
+        {
+          "area": "Hartlepool",
+          "split": "Depression, bad nerves or anxiety",
+          "total_inactivity": 1400.0,
+          "categories": {
+            "Inactive - Long term sick": 400.0,
+            "Inactive - Temporary Sick": 400.0
+          }
+        },
+        {
+          "area": "Hartlepool",
+          "split": "Mental illness or other nervous disorders",
+          "total_inactivity": 1000.0,
+          "categories": {
+            "Inactive - Long term sick": 500.0
+          }
+        },
+        {
+          "area": "Hartlepool",
+          "split": "Progressive illness n.e.c.",
+          "total_inactivity": 500.0,
+          "categories": {
+            "Inactive - Long term sick": 300.0
+          }
+        },
+        {
+          "area": "Hartlepool",
+          "split": "Other problems or disabilities",
+          "total_inactivity": 1100.0,
+          "categories": {
+            "Inactive - Long term sick": 700.0
+          }
+        },
+        {
+          "area": "Middlesbrough",
+          "split": "No long-lasting health condition or not disclosed",
+          "total_inactivity": 9900.0,
+          "categories": {
+            "Inactive - Looking after family / home": 3800.0,
+            "Inactive - Other": 1400.0,
+            "Inactive - Retired": 1100.0,
+            "Inactive - Student": 3500.0
+          }
+        },
+        {
+          "area": "Middlesbrough",
+          "split": "Problems or disabilities connected with arms or hands",
+          "total_inactivity": 1000.0,
+          "categories": {
+            "Inactive - Retired": 400.0
+          }
+        },
+        {
+          "area": "Middlesbrough",
+          "split": "Problems or disabilities connected with legs and feet",
+          "total_inactivity": 1300.0,
+          "categories": {
+            "Inactive - Long term sick": 800.0
+          }
+        },
+        {
+          "area": "Middlesbrough",
+          "split": "Chest or breathing problems, asthma, bronchitis",
+          "total_inactivity": 1600.0,
+          "categories": {
+            "Inactive - Long term sick": 1200.0,
+            "Inactive - Looking after family / home": 300.0
+          }
+        },
+        {
+          "area": "Middlesbrough",
+          "split": "Diabetes",
+          "total_inactivity": 1100.0,
+          "categories": {
+            "Inactive - Long term sick": 400.0
+          }
+        },
+        {
+          "area": "Middlesbrough",
+          "split": "Depression, bad nerves or anxiety",
+          "total_inactivity": 2500.0,
+          "categories": {
+            "Inactive - Long term sick": 1100.0,
+            "Inactive - Looking after family / home": 1100.0
+          }
+        },
+        {
+          "area": "Middlesbrough",
+          "split": "Mental illness or other nervous disorders",
+          "total_inactivity": 2600.0,
+          "categories": {
+            "Inactive - Long term sick": 1700.0
+          }
+        },
+        {
+          "area": "Middlesbrough",
+          "split": "Progressive illness n.e.c.",
+          "total_inactivity": 1000.0,
+          "categories": {
+            "Inactive - Long term sick": 700.0
+          }
+        },
+        {
+          "area": "Redcar & Cleaveland",
+          "split": "No long-lasting health condition or not disclosed",
+          "total_inactivity": 7600.0,
+          "categories": {
+            "Inactive - Long term sick": 1000.0,
+            "Inactive - Looking after family / home": 1900.0,
+            "Inactive - Other": 700.0,
+            "Inactive - Retired": 1600.0,
+            "Inactive - Student": 2300.0
+          }
+        },
+        {
+          "area": "Redcar & Cleaveland",
+          "split": "Problems or disabilities connected with back and neck",
+          "total_inactivity": 600.0,
+          "categories": {
+            "Inactive - Long term sick": 500.0
+          }
+        },
+        {
+          "area": "Redcar & Cleaveland",
+          "split": "Stomach, liver, kidney or digestion problems",
+          "total_inactivity": 600.0,
+          "categories": {
+            "Inactive - Long term sick": 400.0,
+            "Inactive - Retired": 300.0
+          }
+        },
+        {
+          "area": "Redcar & Cleaveland",
+          "split": "Diabetes",
+          "total_inactivity": 500.0,
+          "categories": {
+            "Inactive - Retired": 300.0
+          }
+        },
+        {
+          "area": "Redcar & Cleaveland",
+          "split": "Depression, bad nerves or anxiety",
+          "total_inactivity": 2500.0,
+          "categories": {
+            "Inactive - Long term sick": 1100.0,
+            "Inactive - Looking after family / home": 400.0
+          }
+        },
+        {
+          "area": "Redcar & Cleaveland",
+          "split": "Autism",
+          "total_inactivity": 1400.0,
+          "categories": {
+            "Inactive - Long term sick": 1100.0
+          }
+        },
+        {
+          "area": "Redcar & Cleaveland",
+          "split": "Severe or specific learning difficulties",
+          "total_inactivity": 1200.0,
+          "categories": {
+            "Inactive - Long term sick": 600.0
+          }
+        },
+        {
+          "area": "Redcar & Cleaveland",
+          "split": "Mental illness or other nervous disorders",
+          "total_inactivity": 1300.0,
+          "categories": {
+            "Inactive - Long term sick": 1100.0
+          }
+        },
+        {
+          "area": "Redcar & Cleaveland",
+          "split": "Progressive illness n.e.c.",
+          "total_inactivity": 1000.0,
+          "categories": {
+            "Inactive - Long term sick": 800.0
+          }
+        },
+        {
+          "area": "Redcar & Cleaveland",
+          "split": "Other problems or disabilities",
+          "total_inactivity": 2700.0,
+          "categories": {
+            "Inactive - Long term sick": 800.0,
+            "Inactive - Looking after family / home": 800.0,
+            "Inactive - Student": 600.0
+          }
+        },
+        {
+          "area": "Stockton-on-Tees",
+          "split": "No long-lasting health condition or not disclosed",
+          "total_inactivity": 12200.0,
+          "categories": {
+            "Inactive - Looking after family / home": 2000.0,
+            "Inactive - Other": 2600.0,
+            "Inactive - Retired": 2700.0,
+            "Inactive - Student": 3700.0
+          }
+        },
+        {
+          "area": "Stockton-on-Tees",
+          "split": "Problems or disabilities connected with arms or hands",
+          "total_inactivity": 1700.0,
+          "categories": {
+            "Inactive - Long term sick": 1100.0
+          }
+        },
+        {
+          "area": "Stockton-on-Tees",
+          "split": "Chest or breathing problems, asthma, bronchitis",
+          "total_inactivity": 1600.0,
+          "categories": {
+            "Inactive - Long term sick": 1200.0
+          }
+        },
+        {
+          "area": "Stockton-on-Tees",
+          "split": "Heart, blood pressure or blood circulation problems",
+          "total_inactivity": 1000.0,
+          "categories": {
+            "Inactive - Retired": 500.0
+          }
+        },
+        {
+          "area": "Stockton-on-Tees",
+          "split": "Depression, bad nerves or anxiety",
+          "total_inactivity": 3300.0,
+          "categories": {
+            "Inactive - Long term sick": 1400.0,
+            "Inactive - Other": 800.0,
+            "Inactive - Student": 1000.0
+          }
+        },
+        {
+          "area": "Stockton-on-Tees",
+          "split": "Mental illness or other nervous disorders",
+          "total_inactivity": 1700.0,
+          "categories": {
+            "Inactive - Long term sick": 1100.0
+          }
+        },
+        {
+          "area": "Stockton-on-Tees",
+          "split": "Progressive illness n.e.c.",
+          "total_inactivity": 1600.0,
+          "categories": {
+            "Inactive - Long term sick": 1600.0
+          }
+        },
+        {
+          "area": "Stockton-on-Tees",
+          "split": "Other problems or disabilities",
+          "total_inactivity": 2300.0,
+          "categories": {
+            "Inactive - Long term sick": 1700.0
+          }
+        }
+      ]
+    },
+    "Table 7": {
+      "title": "Table 7",
+      "areaColumn": "Combined Authority or Local Authority",
+      "splitColumn": "Number of health conditions",
+      "categories": [
+        "Inactive - Long term sick",
+        "Inactive - Looking after family / home",
+        "Inactive - Other",
+        "Inactive - Retired",
+        "Inactive - Student"
+      ],
+      "rows": [
+        {
+          "area": "Darlington",
+          "split": "No long-lasting health condition",
+          "total_inactivity": 4700.0,
+          "categories": {
+            "Inactive - Long term sick": 300.0,
+            "Inactive - Looking after family / home": 1600.0,
+            "Inactive - Other": 600.0,
+            "Inactive - Retired": 900.0,
+            "Inactive - Student": 1400.0
+          }
+        },
+        {
+          "area": "Darlington",
+          "split": "1",
+          "total_inactivity": 3000.0,
+          "categories": {
+            "Inactive - Long term sick": 800.0,
+            "Inactive - Looking after family / home": 700.0,
+            "Inactive - Other": 500.0,
+            "Inactive - Retired": 600.0,
+            "Inactive - Student": 300.0
+          }
+        },
+        {
+          "area": "Darlington",
+          "split": "2",
+          "total_inactivity": 1700.0,
+          "categories": {
+            "Inactive - Long term sick": 700.0,
+            "Inactive - Looking after family / home": 400.0,
+            "Inactive - Retired": 200.0,
+            "Inactive - Student": 200.0
+          }
+        },
+        {
+          "area": "Darlington",
+          "split": "3 to 5",
+          "total_inactivity": 2700.0,
+          "categories": {
+            "Inactive - Long term sick": 1200.0,
+            "Inactive - Looking after family / home": 700.0,
+            "Inactive - Other": 500.0,
+            "Inactive - Retired": 400.0
+          }
+        },
+        {
+          "area": "Darlington",
+          "split": "6 or more",
+          "total_inactivity": 1100.0,
+          "categories": {
+            "Inactive - Long term sick": 1000.0
+          }
+        },
+        {
+          "area": "Hartlepool",
+          "split": "No long-lasting health condition",
+          "total_inactivity": 5400.0,
+          "categories": {
+            "Inactive - Looking after family / home": 1000.0,
+            "Inactive - Other": 900.0,
+            "Inactive - Retired": 900.0,
+            "Inactive - Student": 2400.0
+          }
+        },
+        {
+          "area": "Hartlepool",
+          "split": "1",
+          "total_inactivity": 2100.0,
+          "categories": {
+            "Inactive - Long term sick": 400.0,
+            "Inactive - Looking after family / home": 500.0,
+            "Inactive - Other": 400.0,
+            "Inactive - Retired": 300.0,
+            "Inactive - Student": 300.0
+          }
+        },
+        {
+          "area": "Hartlepool",
+          "split": "2",
+          "total_inactivity": 3000.0,
+          "categories": {
+            "Inactive - Long term sick": 1400.0,
+            "Inactive - Looking after family / home": 500.0,
+            "Inactive - Other": 400.0,
+            "Inactive - Retired": 600.0
+          }
+        },
+        {
+          "area": "Hartlepool",
+          "split": "3 to 5",
+          "total_inactivity": 3300.0,
+          "categories": {
+            "Inactive - Long term sick": 2300.0,
+            "Inactive - Looking after family / home": 300.0,
+            "Inactive - Other": 300.0,
+            "Inactive - Retired": 300.0
+          }
+        },
+        {
+          "area": "Hartlepool",
+          "split": "6 or more",
+          "total_inactivity": 1900.0,
+          "categories": {
+            "Inactive - Long term sick": 1700.0
+          }
+        },
+        {
+          "area": "Middlesbrough",
+          "split": "No long-lasting health condition",
+          "total_inactivity": 9900.0,
+          "categories": {
+            "Inactive - Looking after family / home": 3800.0,
+            "Inactive - Other": 1400.0,
+            "Inactive - Retired": 1100.0,
+            "Inactive - Student": 3500.0
+          }
+        },
+        {
+          "area": "Middlesbrough",
+          "split": "1",
+          "total_inactivity": 5100.0,
+          "categories": {
+            "Inactive - Long term sick": 1400.0,
+            "Inactive - Looking after family / home": 1900.0,
+            "Inactive - Retired": 700.0,
+            "Inactive - Student": 600.0
+          }
+        },
+        {
+          "area": "Middlesbrough",
+          "split": "2",
+          "total_inactivity": 2700.0,
+          "categories": {
+            "Inactive - Looking after family / home": 1100.0,
+            "Inactive - Other": 800.0
+          }
+        },
+        {
+          "area": "Middlesbrough",
+          "split": "3 to 5",
+          "total_inactivity": 5200.0,
+          "categories": {
+            "Inactive - Long term sick": 4200.0,
+            "Inactive - Retired": 300.0
+          }
+        },
+        {
+          "area": "Middlesbrough",
+          "split": "6 or more",
+          "total_inactivity": 2700.0,
+          "categories": {
+            "Inactive - Long term sick": 2200.0
+          }
+        },
+        {
+          "area": "Redcar & Cleveland",
+          "split": "No long-lasting health condition",
+          "total_inactivity": 6700.0,
+          "categories": {
+            "Inactive - Looking after family / home": 1900.0,
+            "Inactive - Other": 700.0,
+            "Inactive - Retired": 1600.0,
+            "Inactive - Student": 2300.0
+          }
+        },
+        {
+          "area": "Redcar & Cleveland",
+          "split": "1",
+          "total_inactivity": 4000.0,
+          "categories": {
+            "Inactive - Long term sick": 1000.0,
+            "Inactive - Looking after family / home": 700.0,
+            "Inactive - Other": 700.0,
+            "Inactive - Retired": 600.0,
+            "Inactive - Student": 1100.0
+          }
+        },
+        {
+          "area": "Redcar & Cleveland",
+          "split": "2",
+          "total_inactivity": 4200.0,
+          "categories": {
+            "Inactive - Long term sick": 1800.0,
+            "Inactive - Looking after family / home": 500.0,
+            "Inactive - Other": 400.0,
+            "Inactive - Retired": 800.0
+          }
+        },
+        {
+          "area": "Redcar & Cleveland",
+          "split": "3 to 5",
+          "total_inactivity": 6100.0,
+          "categories": {
+            "Inactive - Long term sick": 4900.0,
+            "Inactive - Looking after family / home": 700.0
+          }
+        },
+        {
+          "area": "Redcar & Cleveland",
+          "split": "6 or more",
+          "total_inactivity": 1800.0,
+          "categories": {
+            "Inactive - Long term sick": 1600.0
+          }
+        },
+        {
+          "area": "Stockton-on-Tees",
+          "split": "No long-lasting health condition",
+          "total_inactivity": 11600.0,
+          "categories": {
+            "Inactive - Looking after family / home": 1700.0,
+            "Inactive - Other": 2600.0,
+            "Inactive - Retired": 2700.0,
+            "Inactive - Student": 3700.0
+          }
+        },
+        {
+          "area": "Stockton-on-Tees",
+          "split": "1",
+          "total_inactivity": 3800.0,
+          "categories": {
+            "Inactive - Long term sick": 1000.0,
+            "Inactive - Looking after family / home": 600.0,
+            "Inactive - Other": 800.0,
+            "Inactive - Retired": 400.0
+          }
+        },
+        {
+          "area": "Stockton-on-Tees",
+          "split": "2",
+          "total_inactivity": 2100.0,
+          "categories": {
+            "Inactive - Long term sick": 1000.0
+          }
+        },
+        {
+          "area": "Stockton-on-Tees",
+          "split": "3 to 5",
+          "total_inactivity": 5500.0,
+          "categories": {
+            "Inactive - Long term sick": 3800.0,
+            "Inactive - Student": 900.0
+          }
+        },
+        {
+          "area": "Stockton-on-Tees",
+          "split": "6 or more",
+          "total_inactivity": 5000.0,
+          "categories": {
+            "Inactive - Long term sick": 3800.0
+          }
+        }
+      ]
+    },
+    "Table 8": {
+      "title": "Table 8",
+      "areaColumn": "Combined Authority or Local Authority",
+      "splitColumn": "Amount of work limiting health status",
+      "categories": [
+        "Inactive - Long term sick or Disabled",
+        "Inactive - Looking after family/home",
+        "Inactive - Other",
+        "Inactive - Retired",
+        "Inactive - Student",
+        "Inactive - Temporary Sick"
+      ],
+      "rows": [
+        {
+          "area": "Darlington",
+          "split": "Yes",
+          "total_inactivity": 5400.0,
+          "categories": {
+            "Inactive - Long term sick or Disabled": 3500.0,
+            "Inactive - Looking after family/home": 1100.0,
+            "Inactive - Retired": 500.0
+          }
+        },
+        {
+          "area": "Darlington",
+          "split": "No",
+          "total_inactivity": 7900.0,
+          "categories": {
+            "Inactive - Long term sick or Disabled": 500.0,
+            "Inactive - Looking after family/home": 2300.0,
+            "Inactive - Other": 1700.0,
+            "Inactive - Retired": 1500.0,
+            "Inactive - Student": 1900.0
+          }
+        },
+        {
+          "area": "Hartlepool",
+          "split": "Yes",
+          "total_inactivity": 8200.0,
+          "categories": {
+            "Inactive - Long term sick or Disabled": 5400.0,
+            "Inactive - Looking after family/home": 1000.0,
+            "Inactive - Other": 600.0,
+            "Inactive - Retired": 400.0,
+            "Inactive - Temporary Sick": 500.0
+          }
+        },
+        {
+          "area": "Hartlepool",
+          "split": "No",
+          "total_inactivity": 7500.0,
+          "categories": {
+            "Inactive - Long term sick or Disabled": 600.0,
+            "Inactive - Looking after family/home": 1400.0,
+            "Inactive - Other": 1300.0,
+            "Inactive - Retired": 1700.0,
+            "Inactive - Student": 2500.0
+          }
+        },
+        {
+          "area": "Middlesbrough",
+          "split": "Yes",
+          "total_inactivity": 12400.0,
+          "categories": {
+            "Inactive - Long term sick or Disabled": 7400.0,
+            "Inactive - Looking after family/home": 2700.0,
+            "Inactive - Other": 600.0,
+            "Inactive - Retired": 500.0,
+            "Inactive - Temporary Sick": 800.0
+          }
+        },
+        {
+          "area": "Middlesbrough",
+          "split": "No",
+          "total_inactivity": 13200.0,
+          "categories": {
+            "Inactive - Long term sick or Disabled": 800.0,
+            "Inactive - Looking after family/home": 4800.0,
+            "Inactive - Other": 2000.0,
+            "Inactive - Retired": 1800.0,
+            "Inactive - Student": 3700.0
+          }
+        },
+        {
+          "area": "Redcar & Cleveland",
+          "split": "Yes",
+          "total_inactivity": 13000.0,
+          "categories": {
+            "Inactive - Long term sick or Disabled": 8800.0,
+            "Inactive - Looking after family/home": 1100.0,
+            "Inactive - Other": 800.0,
+            "Inactive - Retired": 1200.0
+          }
+        },
+        {
+          "area": "Redcar & Cleveland",
+          "split": "No",
+          "total_inactivity": 9900.0,
+          "categories": {
+            "Inactive - Looking after family/home": 2700.0,
+            "Inactive - Other": 1100.0,
+            "Inactive - Retired": 2000.0,
+            "Inactive - Student": 3500.0
+          }
+        },
+        {
+          "area": "Stockton-on-Tees",
+          "split": "Yes",
+          "total_inactivity": 12900.0,
+          "categories": {
+            "Inactive - Long term sick or Disabled": 9200.0,
+            "Inactive - Other": 1300.0,
+            "Inactive - Student": 1400.0
+          }
+        },
+        {
+          "area": "Stockton-on-Tees",
+          "split": "No",
+          "total_inactivity": 15100.0,
+          "categories": {
+            "Inactive - Looking after family/home": 2800.0,
+            "Inactive - Other": 2900.0,
+            "Inactive - Retired": 3500.0,
+            "Inactive - Student": 4800.0
+          }
+        }
+      ]
+    },
+    "Table 9": {
+      "title": "Table 9",
+      "areaColumn": "Combined Authority or Local Authority",
+      "splitColumn": "Kind of work limiting health status",
+      "categories": [
+        "Inactive - Long term sick or Disabled",
+        "Inactive - Looking after family/home",
+        "Inactive - Other",
+        "Inactive - Retired",
+        "Inactive - Student",
+        "Inactive - Temporary Sick"
+      ],
+      "rows": [
+        {
+          "area": "Darlington",
+          "split": "Yes",
+          "total_inactivity": 5900.0,
+          "categories": {
+            "Inactive - Long term sick or Disabled": 3600.0,
+            "Inactive - Looking after family/home": 1300.0,
+            "Inactive - Other": 500.0,
+            "Inactive - Retired": 400.0
+          }
+        },
+        {
+          "area": "Darlington",
+          "split": "No",
+          "total_inactivity": 7400.0,
+          "categories": {
+            "Inactive - Long term sick or Disabled": 400.0,
+            "Inactive - Looking after family/home": 2100.0,
+            "Inactive - Other": 1400.0,
+            "Inactive - Retired": 1600.0,
+            "Inactive - Student": 1900.0
+          }
+        },
+        {
+          "area": "Hartlepool",
+          "split": "Yes",
+          "total_inactivity": 8700.0,
+          "categories": {
+            "Inactive - Long term sick or Disabled": 5800.0,
+            "Inactive - Looking after family/home": 1100.0,
+            "Inactive - Other": 600.0,
+            "Inactive - Retired": 400.0,
+            "Inactive - Temporary Sick": 500.0
+          }
+        },
+        {
+          "area": "Hartlepool",
+          "split": "No",
+          "total_inactivity": 7000.0,
+          "categories": {
+            "Inactive - Looking after family/home": 1300.0,
+            "Inactive - Other": 1300.0,
+            "Inactive - Retired": 1700.0,
+            "Inactive - Student": 2500.0
+          }
+        },
+        {
+          "area": "Middlesbrough",
+          "split": "Yes",
+          "total_inactivity": 12100.0,
+          "categories": {
+            "Inactive - Long term sick or Disabled": 7400.0,
+            "Inactive - Looking after family/home": 2700.0,
+            "Inactive - Other": 500.0,
+            "Inactive - Retired": 500.0,
+            "Inactive - Temporary Sick": 800.0
+          }
+        },
+        {
+          "area": "Middlesbrough",
+          "split": "No",
+          "total_inactivity": 13500.0,
+          "categories": {
+            "Inactive - Long term sick or Disabled": 800.0,
+            "Inactive - Looking after family/home": 4800.0,
+            "Inactive - Other": 2100.0,
+            "Inactive - Retired": 1800.0,
+            "Inactive - Student": 3900.0
+          }
+        },
+        {
+          "area": "Redcar & Cleveland",
+          "split": "Yes",
+          "total_inactivity": 13700.0,
+          "categories": {
+            "Inactive - Long term sick or Disabled": 8800.0,
+            "Inactive - Looking after family/home": 1100.0,
+            "Inactive - Other": 1100.0,
+            "Inactive - Retired": 1100.0,
+            "Inactive - Student": 1000.0
+          }
+        },
+        {
+          "area": "Redcar & Cleveland",
+          "split": "No",
+          "total_inactivity": 9200.0,
+          "categories": {
+            "Inactive - Looking after family/home": 2700.0,
+            "Inactive - Other": 800.0,
+            "Inactive - Retired": 2100.0,
+            "Inactive - Student": 3000.0
+          }
+        },
+        {
+          "area": "Stockton-on-Tees",
+          "split": "Yes",
+          "total_inactivity": 13000.0,
+          "categories": {
+            "Inactive - Long term sick or Disabled": 9600.0,
+            "Inactive - Other": 800.0,
+            "Inactive - Student": 1400.0
+          }
+        },
+        {
+          "area": "Stockton-on-Tees",
+          "split": "No",
+          "total_inactivity": 15000.0,
+          "categories": {
+            "Inactive - Looking after family/home": 2500.0,
+            "Inactive - Other": 3400.0,
+            "Inactive - Retired": 3500.0,
+            "Inactive - Student": 4800.0
+          }
+        }
+      ]
+    }
+  },
+  "iod": {
+    "table10": {
+      "title": "IoD 2025 \u2013 IMD Deciles (LSOAs per Local Authority)",
+      "las": [
+        "Darlington",
+        "Hartlepool",
+        "Middlesbrough",
+        "Redcar and Cleveland",
+        "Stockton-on-Tees"
+      ],
+      "deciles": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "counts": [
+        [
+          13.0,
+          6.0,
+          7.0,
+          9.0,
+          6.0,
+          4.0,
+          4.0,
+          4.0,
+          4.0,
+          9.0
+        ],
+        [
+          24.0,
+          6.0,
+          5.0,
+          1.0,
+          4.0,
+          1.0,
+          4.0,
+          6.0,
+          4.0,
+          2.0
+        ],
+        [
+          45.0,
+          9.0,
+          2.0,
+          3.0,
+          5.0,
+          5.0,
+          8.0,
+          4.0,
+          6.0,
+          3.0
+        ],
+        [
+          22.0,
+          10.0,
+          9.0,
+          9.0,
+          10.0,
+          5.0,
+          3.0,
+          7.0,
+          7.0,
+          6.0
+        ],
+        [
+          24.0,
+          17.0,
+          10.0,
+          8.0,
+          4.0,
+          9.0,
+          6.0,
+          11.0,
+          21.0,
+          14.0
+        ]
+      ],
+      "percents": [
+        [
+          19.7,
+          9.09,
+          10.61,
+          13.64,
+          9.09,
+          6.06,
+          6.06,
+          6.06,
+          6.06,
+          13.64
+        ],
+        [
+          42.11,
+          10.53,
+          8.77,
+          1.75,
+          7.02,
+          1.75,
+          7.02,
+          10.53,
+          7.02,
+          3.51
+        ],
+        [
+          50.0,
+          10.0,
+          2.22,
+          3.33,
+          5.56,
+          5.56,
+          8.89,
+          4.44,
+          6.67,
+          3.33
+        ],
+        [
+          25.0,
+          11.36,
+          10.23,
+          10.23,
+          11.36,
+          5.68,
+          3.41,
+          7.95,
+          7.95,
+          6.82
+        ],
+        [
+          19.35,
+          13.71,
+          8.06,
+          6.45,
+          3.23,
+          7.26,
+          4.84,
+          8.87,
+          16.94,
+          11.29
+        ]
+      ]
+    },
+    "domain_summary": {
+      "Darlington": {
+        "Income": 15.15,
+        "Employment": 16.67,
+        "Health": 25.76,
+        "Education": 12.12,
+        "Crime": 22.73,
+        "Barriers": 3.03,
+        "Living Environment": 18.18
+      },
+      "Hartlepool": {
+        "Income": 40.35,
+        "Employment": 49.12,
+        "Health": 54.39,
+        "Education": 24.56,
+        "Crime": 35.09,
+        "Barriers": 0.0,
+        "Living Environment": 14.04
+      },
+      "Middlesbrough": {
+        "Income": 45.56,
+        "Employment": 46.67,
+        "Health": 57.78,
+        "Education": 44.44,
+        "Crime": 54.44,
+        "Barriers": 0.0,
+        "Living Environment": 13.33
+      },
+      "Redcar and Cleveland": {
+        "Income": 22.73,
+        "Employment": 31.82,
+        "Health": 32.95,
+        "Education": 13.64,
+        "Crime": 27.27,
+        "Barriers": 2.27,
+        "Living Environment": 9.09
+      },
+      "Stockton-on-Tees": {
+        "Income": 17.74,
+        "Employment": 24.19,
+        "Health": 37.1,
+        "Education": 13.71,
+        "Crime": 23.39,
+        "Barriers": 2.42,
+        "Living Environment": 4.84
+      }
+    }
+  }
+}
